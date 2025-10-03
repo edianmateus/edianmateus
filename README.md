@@ -19,6 +19,7 @@ I have a strong interest in **software architecture, API integrations**, and del
 - **Testing:** Jest, Cypress  
 - **Others:** Docker, Swagger, Jenkins, GitHub Actions  
 - **Best practices in version control with Git/GitHub**  
+- And others tecnologies
 
 (Portuguese Version)
 
@@ -43,3 +44,4 @@ Tenho grande interesse em **arquitetura de software, integrações com APIs** e 
 - **Testes:** Jest, Cypress  
 - **Outros:** Docker, Swagger, Jenkins, GitHub Actions  
 - **Boas práticas de versionamento com Git/GitHub**  
+- E outras tecnologias
