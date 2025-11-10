@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Edian Mateus Zuhl  
 
 ## 🚀 About Me  
-I am a **front-end developer specialist**, with strong experience in building modern, responsive, and high-performance user interfaces focused on **UX/UI**.  
+I am a **Web developer specialist**, with strong experience in building modern, responsive, and high-performance user interfaces focused on **UX/UI**.  
 I have a strong interest in **software architecture, API integrations**, and delivering **clean, testable, and high-quality code**.  
 
 ## 🎓 Education  
@@ -26,7 +26,7 @@ I have a strong interest in **software architecture, API integrations**, and del
 # 👋 Olá, eu sou o Edian Mateus Zuhl  
 
 ## 🚀 Sobre mim  
-Sou **desenvolvedor especializado em front-end**, com forte experiência na criação de interfaces modernas, responsivas e otimizadas para performance e **UX/UI**.  
+Sou **desenvolvedor especializado em web**, com forte experiência na criação de interfaces modernas, responsivas e otimizadas para performance e **UX/UI**.  
 Tenho grande interesse em **arquitetura de software, integrações com APIs** e na busca por **código limpo, testável e de alta qualidade**.  
 
 ## 🎓 Formação  
